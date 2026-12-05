@@ -1,1 +1,1 @@
-Personal Project Website
+Personal Website Project
